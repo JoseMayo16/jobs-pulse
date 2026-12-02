@@ -1283,5 +1283,46 @@
    "Vue": 1
   },
   "thread_id": "50338728"
+ },
+ "2026-12": {
+  "posts": 81,
+  "remote": 51,
+  "skills": {
+   "AWS": 13,
+   "Azure": 2,
+   "C#": 3,
+   "C++": 3,
+   "Django": 1,
+   "Docker": 3,
+   "Elixir": 1,
+   "FastAPI": 2,
+   "GCP": 4,
+   "GraphQL": 2,
+   "Java": 1,
+   "JavaScript": 3,
+   "Kafka": 2,
+   "Kubernetes": 8,
+   "LLMs": 19,
+   "Machine Learning": 17,
+   "MongoDB": 1,
+   "Next.js": 8,
+   "Node.js": 9,
+   "PostgreSQL": 20,
+   "PyTorch": 3,
+   "Python": 26,
+   "Rails": 2,
+   "React": 21,
+   "React Native": 3,
+   "Redis": 3,
+   "Ruby": 2,
+   "Rust": 3,
+   "Scala": 1,
+   "Snowflake": 2,
+   "Spark": 1,
+   "Swift": 2,
+   "Terraform": 6,
+   "TypeScript": 25
+  },
+  "thread_id": "50716606"
  }
 }
