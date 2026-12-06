@@ -1285,8 +1285,8 @@
   "thread_id": "50338728"
  },
  "2026-12": {
-  "posts": 171,
-  "remote": 97,
+  "posts": 174,
+  "remote": 101,
   "skills": {
    "AWS": 25,
    "Azure": 3,
@@ -1310,11 +1310,11 @@
    "Next.js": 13,
    "Node.js": 14,
    "PHP": 1,
-   "PostgreSQL": 31,
+   "PostgreSQL": 32,
    "PyTorch": 3,
    "Python": 50,
    "Rails": 4,
-   "React": 32,
+   "React": 33,
    "React Native": 3,
    "Redis": 4,
    "Ruby": 7,
@@ -1324,7 +1324,7 @@
    "Spring": 1,
    "Swift": 3,
    "Terraform": 10,
-   "TypeScript": 45,
+   "TypeScript": 46,
    "Vue": 1,
    "dbt": 1
   },
