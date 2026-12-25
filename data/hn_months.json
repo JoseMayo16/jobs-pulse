@@ -1285,8 +1285,8 @@
   "thread_id": "50338728"
  },
  "2026-12": {
-  "posts": 226,
-  "remote": 134,
+  "posts": 225,
+  "remote": 133,
   "skills": {
    "AWS": 27,
    "Angular": 1,
@@ -1296,10 +1296,10 @@
    "Django": 3,
    "Docker": 7,
    "Elixir": 3,
-   "FastAPI": 4,
-   "GCP": 11,
+   "FastAPI": 3,
+   "GCP": 10,
    "Go": 12,
-   "GraphQL": 7,
+   "GraphQL": 6,
    "Java": 6,
    "JavaScript": 6,
    "Kafka": 3,
@@ -1308,14 +1308,14 @@
    "LLMs": 39,
    "Machine Learning": 37,
    "MongoDB": 2,
-   "Next.js": 19,
+   "Next.js": 18,
    "Node.js": 19,
    "PHP": 2,
-   "PostgreSQL": 41,
+   "PostgreSQL": 40,
    "PyTorch": 3,
-   "Python": 59,
+   "Python": 58,
    "Rails": 5,
-   "React": 46,
+   "React": 45,
    "React Native": 10,
    "Redis": 3,
    "Ruby": 7,
@@ -1327,9 +1327,9 @@
    "Swift": 5,
    "Tailwind": 1,
    "Terraform": 12,
-   "TypeScript": 62,
+   "TypeScript": 61,
    "Vue": 1,
-   "dbt": 2
+   "dbt": 1
   },
   "thread_id": "50716606"
  }
